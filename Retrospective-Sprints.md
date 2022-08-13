@@ -1,0 +1,6 @@
+Proyecto integrador: Retrospectiva Sprint 0 y 1  
+
+Dentro de la sección WIKI, en el mismo repositorio grupal, el Scrum Master deberá crear una entrada en la cual realizarán una breve retrospectiva (NO MÁS DE 5 -CINCO- RENGLONES), como cierre de Sprint. Por ejemplo: describir cómo fue la comunicación entre los integrantes del equipo, si funcionó y qué acciones tomarán como acción para los próximos sprints. Se puede acompañar el link a una herramienta sugerida para esta Ceremonia de “Retro”, como el siguiente modelo
+
+En base a lo charlado en la retrospectiva entre los integrantes activos del grupo, resaltamos que las actividades en su mayoria fueron presentadas en tiempo y forma. Sin embargo cabe aclarar que, logicamente considerando que es nuestro primer acercamiento con las herramientas de trabajo, hay muchas cuestiones a mejorar; principalmente la comunicacion y coordinacion entre los miembros para las reuniones sincronicas y en el uso de Git y Github de forma eficiente.Luego de este analisis nos propusimos a organizar prácticas y reuniones en las  que puedan asistir todos, para lograr reuniones de calidad y ponernos al día en cuanto a conocimientos todos los miembros del grupo, apoyandonos mutuamente.
+
